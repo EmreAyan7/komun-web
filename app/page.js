@@ -1,9 +1,9 @@
 import Navbar from '@/components/Navbar'
-import Hero from '@/components/Hero'
 import Footer from '@/components/Footer'
 import BackToTop from '@/components/BackToTop'
 import EtkinlikCard from '@/components/EtkinlikCard'
 import KomunLogo from '@/components/KomunLogo'
+import AtmosferSlider from '@/components/AtmosferSlider'
 import { getYaklasanEtkinlikler } from '@/lib/sanity'
 
 export default async function Home() {
@@ -13,7 +13,7 @@ export default async function Home() {
     <>
       <Navbar />
       <main>
-        <Hero />
+        <AtmosferSlider />
 
         {/* ── About teaser ── */}
         <section className="py-20 md:py-28 border-b border-border/30">
