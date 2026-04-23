@@ -1,6 +1,6 @@
 # KOMÜN — Web Sitesi
 
-Next.js 14 + Sanity CMS ile yapılmış Komün Galataport rooftop web sitesi.
+Next.js 15 + Sanity CMS ile yapılmış Komün Galataport rooftop web sitesi.
 
 ---
 
@@ -44,15 +44,16 @@ Tarayıcıda aç: [http://localhost:3000](http://localhost:3000)
 
 ## Sanity Studio (CMS)
 
-Arkadaşın etkinlik ve fotoğraf ekleyebilmesi için:
+Web sitesi build'inin hızlı kalması için Sanity Studio, Next.js `/studio` route'u olarak gömülü değildir. Arkadaşın etkinlik ve fotoğraf ekleyebilmesi için ayrı Studio sunucusunu başlat:
 
 ```
-http://localhost:3000/studio
+npm run sanity
 ```
 
-Deploy ettikten sonra:
+Tarayıcıda aç:
+
 ```
-https://komunistanbul.com/studio
+http://localhost:3333
 ```
 
 ### Studio'da ne yapabilir?
@@ -116,7 +117,6 @@ komun-web/
 │   ├── etkinlikler/page.js    # Etkinlikler listesi
 │   ├── galeri/page.js         # Fotoğraf galerisi
 │   ├── iletisim/page.js       # İletişim & harita
-│   └── studio/[[...tool]]/    # Sanity Studio (CMS)
 ├── components/
 │   ├── Navbar.js              # Navigasyon
 │   ├── Hero.js                # Video hero
